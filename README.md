@@ -26,7 +26,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:50 AM UTC
+			2026/12/9 2:57 AM UTC
 		</td>
 		<td>
 			3
@@ -42,7 +42,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:50 AM UTC
+			2026/12/9 2:57 AM UTC
 		</td>
 		<td>
 			25
@@ -58,7 +58,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:51 AM UTC
+			2026/12/9 2:58 AM UTC
 		</td>
 		<td>
 			106
@@ -74,7 +74,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:51 AM UTC
+			2026/12/9 2:58 AM UTC
 		</td>
 		<td>
 			103
@@ -90,7 +90,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:51 AM UTC
+			2026/12/9 2:58 AM UTC
 		</td>
 		<td>
 			3721
@@ -106,7 +106,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:51 AM UTC
+			2026/12/9 2:58 AM UTC
 		</td>
 		<td>
 			58
@@ -122,7 +122,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 12:00 AM UTC
+			2026/12/9 2:59 AM UTC
 		</td>
 		<td>
 			1039
@@ -138,7 +138,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:52 AM UTC
+			2026/12/9 2:59 AM UTC
 		</td>
 		<td>
 			984
@@ -154,7 +154,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:52 AM UTC
+			2026/12/9 2:59 AM UTC
 		</td>
 		<td>
 			182
@@ -170,7 +170,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:52 AM UTC
+			2026/12/9 2:59 AM UTC
 		</td>
 		<td>
 			560
@@ -186,7 +186,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 12:00 AM UTC
+			2026/12/9 2:59 AM UTC
 		</td>
 		<td>
 			1647
@@ -202,7 +202,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:53 AM UTC
+			2026/12/9 3:00 AM UTC
 		</td>
 		<td>
 			377
@@ -218,7 +218,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:53 AM UTC
+			2026/12/9 3:00 AM UTC
 		</td>
 		<td>
 			1071
@@ -234,7 +234,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:53 AM UTC
+			2026/12/9 3:00 AM UTC
 		</td>
 		<td>
 			967
@@ -250,7 +250,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 12:00 AM UTC
+			2026/12/9 3:00 AM UTC
 		</td>
 		<td>
 			1848
@@ -266,7 +266,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:54 AM UTC
+			2026/12/9 3:01 AM UTC
 		</td>
 		<td>
 			196
@@ -282,7 +282,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:54 AM UTC
+			2026/12/9 3:01 AM UTC
 		</td>
 		<td>
 			70
@@ -298,7 +298,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:54 AM UTC
+			2026/12/9 3:01 AM UTC
 		</td>
 		<td>
 			380
@@ -314,7 +314,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 12:00 AM UTC
+			2026/12/9 3:01 AM UTC
 		</td>
 		<td>
 			133
@@ -330,7 +330,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 12:00 AM UTC
+			2026/12/9 3:02 AM UTC
 		</td>
 		<td>
 			606
@@ -346,7 +346,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:55 AM UTC
+			2026/12/9 3:02 AM UTC
 		</td>
 		<td>
 			1140
@@ -362,7 +362,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 12:00 AM UTC
+			2026/12/9 3:02 AM UTC
 		</td>
 		<td>
 			930
@@ -378,7 +378,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:56 AM UTC
+			2026/12/9 3:03 AM UTC
 		</td>
 		<td>
 			134
@@ -394,7 +394,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:56 AM UTC
+			2026/12/9 3:03 AM UTC
 		</td>
 		<td>
 			31
@@ -410,7 +410,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 12:00 AM UTC
+			2026/12/9 3:03 AM UTC
 		</td>
 		<td>
 			243
@@ -426,7 +426,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 12:00 AM UTC
+			2026/12/9 3:03 AM UTC
 		</td>
 		<td>
 			1267
@@ -442,7 +442,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:57 AM UTC
+			2026/12/9 3:04 AM UTC
 		</td>
 		<td>
 			69
@@ -453,12 +453,28 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 	</tr>
 	<tr>
 		<td>
+			<a href="https://github.com/x404xx/Views-Counter/tree/master/readme/645056894/week.md">
+				GPT-Unli
+			</a>
+		</td>
+		<td>
+			2026/12/9 3:04 AM UTC
+		</td>
+		<td>
+			12
+		</td>
+		<td>
+			<img alt="Response time graph" src="https://github.com/x404xx/Views-Counter/raw/master/graph/645056894/small/week.png" height="20"> 19
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="https://github.com/x404xx/Views-Counter/tree/master/readme/644115755/week.md">
 				Shako-CLI
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:57 AM UTC
+			2026/12/9 3:04 AM UTC
 		</td>
 		<td>
 			4
@@ -469,12 +485,60 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 	</tr>
 	<tr>
 		<td>
+			<a href="https://github.com/x404xx/Views-Counter/tree/master/readme/664115134/week.md">
+				LiteQuran-Scraper
+			</a>
+		</td>
+		<td>
+			2026/12/9 3:04 AM UTC
+		</td>
+		<td>
+			8
+		</td>
+		<td>
+			<img alt="Response time graph" src="https://github.com/x404xx/Views-Counter/raw/master/graph/664115134/small/week.png" height="20"> 8
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="https://github.com/x404xx/Views-Counter/tree/master/readme/645064493/week.md">
+				GPT-Go
+			</a>
+		</td>
+		<td>
+			2026/12/9 3:05 AM UTC
+		</td>
+		<td>
+			9
+		</td>
+		<td>
+			<img alt="Response time graph" src="https://github.com/x404xx/Views-Counter/raw/master/graph/645064493/small/week.png" height="20"> 18
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<a href="https://github.com/x404xx/Views-Counter/tree/master/readme/569889698/week.md">
+				Proxy-Scraper
+			</a>
+		</td>
+		<td>
+			2026/12/9 3:05 AM UTC
+		</td>
+		<td>
+			313
+		</td>
+		<td>
+			<img alt="Response time graph" src="https://github.com/x404xx/Views-Counter/raw/master/graph/569889698/small/week.png" height="20"> 1269
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="https://github.com/x404xx/Views-Counter/tree/master/readme/647790552/week.md">
 				Stupid-GPT
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:58 AM UTC
+			2026/12/9 3:05 AM UTC
 		</td>
 		<td>
 			17
@@ -485,12 +549,28 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 	</tr>
 	<tr>
 		<td>
+			<a href="https://github.com/x404xx/Views-Counter/tree/master/readme/646588021/week.md">
+				GPT-Collections
+			</a>
+		</td>
+		<td>
+			2026/12/9 3:05 AM UTC
+		</td>
+		<td>
+			12
+		</td>
+		<td>
+			<img alt="Response time graph" src="https://github.com/x404xx/Views-Counter/raw/master/graph/646588021/small/week.png" height="20"> 17
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<a href="https://github.com/x404xx/Views-Counter/tree/master/readme/640534444/week.md">
 				Spoti-Tube-Downloader
 			</a>
 		</td>
 		<td>
-			2026/12/8 5:59 AM UTC
+			2026/12/9 3:06 AM UTC
 		</td>
 		<td>
 			22
@@ -501,7 +581,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 	</tr>
 </table>
 
-<small><i>Last updated on 2026/12/10 11:57 AM UTC</i></small>
+<small><i>Last updated on 2026/12/11 5:02 AM UTC</i></small>
 
 ## ✂️Copy and 📋 Paste
 ### Total Views Badge
